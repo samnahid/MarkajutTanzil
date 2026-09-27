@@ -1,0 +1,1606 @@
+<!DOCTYPE html>
+<html lang="bn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Favicon: মাদরাসার মূল লোগো -->
+    <link rel="icon" type="image/webp" href="logo.webp">
+    
+    <!-- SEO Meta Tags for Markajul Quran Madrasha -->
+    <title>মারকাযুল কুরআন মাদ্রাসা | মানুষের কল্যাণে প্রতিষ্ঠিত | ঘোড়াঘাট, দিনাজপুর</title>
+    <meta name="description" content="মারকাযুল কুরআন মাদ্রাসা, বারপাইকেরগড়, রাণীগঞ্জ বাজার, ঘোড়াঘাট, দিনাজপুর। হিফজুল কুরআন এবং শিশু শ্রেণি থেকে জেনারেল ও ইসলামিক শিক্ষার সমন্বয়ে আদর্শ দ্বীনি শিক্ষা প্রতিষ্ঠান।">
+    <meta name="keywords" content="মারকাযুল কুরআন মাদ্রাসা, Markajul Quran Madrasha, ঘোড়াঘাট মাদ্রাসা, দিনাজপুর মাদ্রাসা, হিফজুল কুরআন, শিশু শ্রেণি, নূরানী মাদ্রাসা, বারপাইকেরগড়, রাণীগঞ্জ বাজার, কওমী মাদ্রাসা, জেনারেল ও ইসলামিক শিক্ষা, হাসানাহ ফাউন্ডেশন">
+    <meta name="author" content="Shamim Ahmed Nahid">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.facebook.com/share/1JpVbr1bix/">
+    <meta property="og:title" content="মারকাযুল কুরআন মাদ্রাসা - মানুষের কল্যাণে প্রতিষ্ঠিত">
+    <meta property="og:description" content="জেনারেল ও ইসলামিক শিক্ষার সমন্বয়ে আদর্শ প্রতিষ্ঠান। বারপাইকেরগড়, (রাণীগঞ্জ বাজার) ঘোড়াঘাট, দিনাজপুর। যোগাযোগ: 01759-101172">
+    <meta property="og:image" content="students.jpg">
+
+    <!-- Twitter Meta Tags -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="মারকাযুল কুরআন মাদ্রাসা | ঘোড়াঘাট, দিনাজপুর">
+    <meta property="twitter:description" content="জেনারেল ও ইসলামিক শিক্ষার সমন্বয়ে আদর্শ প্রতিষ্ঠান। হিফজুল কুরআন ও শিশু শ্রেণি।">
+    <meta property="twitter:image" content="students.jpg">
+
+    <!-- Google Fonts: Hind Siliguri (বাংলা টাইপোগ্রাফি) & Outfit (আধুনিক ইংরেজি ও সংখ্যা) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS: আল্ট্রা-স্মুথ স্ক্রল মোশনের জন্য -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        bengali: ['Hind Siliguri', 'sans-serif'],
+                        outfit: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        // মারকাযুল কুরআন মাদরাসার লোগো অনুযায়ী কালার প্যালেট (মেরুন/ক্রিমসন, গোল্ড এবং ইসলামিক এমারেল্ড গ্রিন)
+                        brand: {
+                            50: '#fff1f2',
+                            100: '#ffe4e6',
+                            200: '#fecdd3',
+                            500: '#e11d48',
+                            600: '#be123c',
+                            700: '#9f1239', // লোগোর মূল মেরুন বর্ডার কালার
+                            800: '#881337',
+                            900: '#701a2b',
+                            950: '#4c0519',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        },
+                        emerald: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            500: '#10b981',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        }
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.07)',
+                        'glow': '0 0 25px rgba(190, 18, 60, 0.25)',
+                        'gold-glow': '0 0 25px rgba(245, 158, 11, 0.3)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #fbfbfd;
+            color: #1e293b;
+            overflow-x: hidden;
+        }
+
+        /* সুন্দর মসৃণ স্ক্রলবার */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+            transition: background 0.3s ease;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* চ্যাটবক্স স্ক্রলবার */
+        .chat-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+        .chat-scroll::-webkit-scrollbar-thumb {
+            background: #e2e8f0;
+            border-radius: 10px;
+        }
+
+        /* স্মুথ মোশন এবং কি-ফ্রেম অ্যানিমেশনসমূহ (Smooth Motion Keyframes) */
+        @keyframes floatSlow {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-10px) rotate(1deg);
+            }
+        }
+        .animate-float-slow {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        @keyframes pulseGlow {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.6;
+                transform: scale(1.08);
+            }
+        }
+        .animate-pulse-glow {
+            animation: pulseGlow 5s ease-in-out infinite;
+        }
+
+        /* কার্ড হোভার স্মুথ ট্রানজিশন (Smooth Card Hover) */
+        .smooth-hover {
+            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease;
+        }
+        .smooth-hover:hover {
+            transform: translateY(-6px);
+        }
+
+        /* ইমেজ স্মুথ জুম (Smooth Image Scale) */
+        .smooth-zoom {
+            transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .group:hover .smooth-zoom {
+            transform: scale(1.06);
+        }
+
+        /* স্ক্রল করলে নেভবারের স্মুথ ট্রানজিশন স্টাইল */
+        .navbar-scrolled {
+            background-color: rgba(255, 255, 255, 0.96) !important;
+            box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.08) !important;
+            border-bottom-color: rgba(226, 232, 240, 0.8) !important;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-brand-700 selection:text-white">
+
+    <!-- ==========================================
+         ১. টপ ইনফরমেশন বার (Top Contact & Notice Bar)
+         ========================================== -->
+    <div class="bg-gradient-to-r from-brand-900 via-brand-800 to-slate-900 text-white text-xs py-2.5 px-4 border-b border-brand-700/40 relative z-50">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <!-- স্লোগান ও মূল লক্ষ্য -->
+            <div class="flex items-center gap-2 font-medium">
+                <span class="bg-gold-500/20 text-gold-400 border border-gold-500/30 px-2 py-0.5 rounded-full text-[11px] font-bold">
+                    <i class="fa-solid fa-moon mr-1"></i> মানুষের কল্যাণে প্রতিষ্ঠিত
+                </span>
+                <span class="hidden md:inline text-slate-300">|</span>
+                <span class="hidden md:inline text-slate-200">জেনারেল ও ইসলামিক শিক্ষার সমন্বয়ে আদর্শ প্রতিষ্ঠান (স্থাপিত: ২০১৮ ইং)</span>
+            </div>
+
+            <!-- হটলাইন ও সোশ্যাল লিঙ্ক -->
+            <div class="flex items-center gap-4 font-semibold text-slate-200">
+                <a href="tel:01759101172" class="hover:text-gold-400 transition-colors flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-gold-400 text-xs"></i> 01759-101172
+                </a>
+                <span class="text-slate-500">•</span>
+                <a href="https://wa.me/8801759101172" target="_blank" class="hover:text-green-400 transition-colors flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-green-400 text-sm"></i> হোয়াটসঅ্যাপ
+                </a>
+                <span class="text-slate-500">•</span>
+                <a href="https://www.facebook.com/share/1JpVbr1bix/" target="_blank" class="hover:text-blue-300 transition-colors flex items-center gap-1.5" title="ফেসবুক পেজ">
+                    <i class="fa-brands fa-facebook-f text-blue-400"></i> ফেসবুক
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         ২. প্রিমিয়াম হেডার ও নেভিগেশন (Glassmorphism Navbar)
+         ========================================== -->
+    <nav id="mainNavbar" class="sticky top-0 w-full z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 transition-all duration-500 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 transition-all duration-300" id="navbarContainer">
+                
+                <!-- মাদরাসার ব্র্যান্ড লোগো ও নাম -->
+                <a href="#" class="flex items-center gap-3.5 group">
+                    <div class="relative">
+                        <!-- লোগো ইমেজ: logo.webp -->
+                        <img src="logo.webp" alt="মারকাযুল কুরআন মাদ্রাসা লোগো" class="w-13 h-14 object-contain group-hover:scale-105 transition-transform duration-300 drop-shadow-md">
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-1.5">
+                            <h1 class="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight group-hover:text-brand-700 transition-colors leading-tight">
+                                মারকাযুল কুরআন মাদ্রাসা
+                            </h1>
+                        </div>
+                        <p class="text-xs font-semibold text-brand-700 tracking-wide mt-0.5 flex items-center gap-1">
+                            <i class="fa-solid fa-location-dot text-[11px] text-brand-600"></i> বারপাইকেরগড়, ঘোড়াঘাট, দিনাজপুর
+                        </p>
+                    </div>
+                </a>
+
+                <!-- ডেস্কটপ মেনু লিঙ্কসমূহ -->
+                <div class="hidden lg:flex items-center space-x-7">
+                    <a href="#about" class="text-slate-700 hover:text-brand-700 font-semibold transition-colors duration-200">মাদ্রাসা পরিচিতি</a>
+                    <a href="#departments" class="text-slate-700 hover:text-brand-700 font-semibold transition-colors duration-200">বিভাগসমূহ</a>
+                    <a href="#hasanah" class="text-slate-700 hover:text-brand-700 font-semibold transition-colors duration-200 flex items-center gap-1.5">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
+                        হাসানাহ ফাউন্ডেশন পার্টনারশিপ
+                    </a>
+                    <a href="#gallery" class="text-slate-700 hover:text-brand-700 font-semibold transition-colors duration-200">গ্যালারি</a>
+                    <a href="#contact" class="text-slate-700 hover:text-brand-700 font-semibold transition-colors duration-200">যোগাযোগ</a>
+                    
+                    <div class="h-6 w-px bg-slate-200"></div>
+
+                    <!-- অ্যাকশন বোতামসমূহ -->
+                    <button onclick="openModal('donationModal')" class="text-brand-700 hover:text-brand-800 bg-brand-50 hover:bg-brand-100/80 px-4 py-2.5 rounded-xl font-bold text-sm transition-all duration-300 flex items-center gap-2 border border-brand-200 hover:shadow-sm">
+                        <i class="fa-solid fa-hand-holding-heart text-brand-600"></i> লিল্লাহ ফান্ডে দান
+                    </button>
+                    <button onclick="openModal('admissionModal')" class="bg-gradient-to-r from-brand-700 to-brand-800 hover:from-brand-800 hover:to-brand-900 text-white px-5 py-2.5 rounded-xl font-bold text-sm shadow-md hover:shadow-glow transform hover:-translate-y-0.5 transition-all duration-300 flex items-center gap-2">
+                        <i class="fa-solid fa-user-graduate text-gold-400"></i> অনলাইন ভর্তি
+                    </button>
+                </div>
+
+                <!-- মোবাইল মেনু টগল বাটন -->
+                <div class="lg:hidden flex items-center gap-2">
+                    <button onclick="openModal('admissionModal')" class="bg-brand-700 text-white text-xs px-3 py-2 rounded-lg font-bold flex items-center gap-1.5 shadow-sm">
+                        ভর্তি আবেদন
+                    </button>
+                    <button id="mobileMenuBtn" class="text-slate-700 hover:text-brand-700 p-2.5 bg-slate-100 rounded-xl focus:outline-none transition-colors" aria-label="মেনু খুলুন">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- মোবাইল মেনু ড্রপডাউন -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-200 shadow-xl transition-all duration-300">
+            <div class="px-5 pt-3 pb-6 space-y-2.5 text-center">
+                <a href="#about" class="block py-2.5 text-slate-700 hover:bg-brand-50 hover:text-brand-700 rounded-xl font-semibold transition-colors">মাদ্রাসা পরিচিতি</a>
+                <a href="#departments" class="block py-2.5 text-slate-700 hover:bg-brand-50 hover:text-brand-700 rounded-xl font-semibold transition-colors">বিভাগসমূহ</a>
+                <a href="#hasanah" class="block py-2.5 text-slate-700 hover:bg-brand-50 hover:text-brand-700 rounded-xl font-semibold transition-colors">হাসানাহ ফাউন্ডেশন কার্যক্রম</a>
+                <a href="#gallery" class="block py-2.5 text-slate-700 hover:bg-brand-50 hover:text-brand-700 rounded-xl font-semibold transition-colors">গ্যালারি</a>
+                <a href="#contact" class="block py-2.5 text-slate-700 hover:bg-brand-50 hover:text-brand-700 rounded-xl font-semibold transition-colors">যোগাযোগ</a>
+                <div class="pt-3 flex flex-col gap-2.5">
+                    <button onclick="openModal('donationModal')" class="w-full bg-gold-50 text-gold-700 border border-gold-300 py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-hand-holding-heart text-gold-600"></i> লিল্লাহ ফান্ডে দান করুন
+                    </button>
+                    <button onclick="openModal('admissionModal')" class="w-full bg-brand-700 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2 shadow-md">
+                        <i class="fa-solid fa-user-graduate text-gold-400"></i> অনলাইন ভর্তি ফরম
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==========================================
+         ৩. হিরো সেকশন (Hero Section with Slider)
+         ========================================== -->
+    <header class="relative pt-10 pb-16 lg:pt-16 lg:pb-24 overflow-hidden bg-gradient-to-b from-brand-50/60 via-white to-slate-50">
+        <!-- ব্যাকগ্রাউন্ড ডেকোরেটিভ স্মুথ গ্লোয়িং এলিমেন্টস -->
+        <div class="absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-brand-200/30 blur-[120px] rounded-full pointer-events-none animate-pulse-glow"></div>
+        <div class="absolute bottom-0 right-0 w-[450px] h-[450px] bg-emerald-100/50 blur-[110px] rounded-full pointer-events-none animate-float-slow"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- বাম পাশ: টেক্সট, হেডলাইন ও সিএলটিএ বাটন -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    
+                    <!-- ভর্তি ব্যাজ -->
+                    <div data-aos="fade-down" data-aos-duration="700" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-brand-200 text-brand-700 text-sm font-bold shadow-sm">
+                        <span class="relative flex h-2.5 w-2.5">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-brand-600"></span>
+                        </span>
+                        ২০২৬ শিক্ষাবর্ষে শিশু শ্রেণি ও হিফজ বিভাগে ভর্তি চলছে
+                    </div>
+
+                    <!-- প্রধান শিরোনাম -->
+                    <h2 data-aos="fade-up" data-aos-duration="750" data-aos-delay="100" class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-[1.2] tracking-tight">
+                        জেনারেল ও ইসলামিক শিক্ষার <br class="hidden sm:inline">সমন্বয়ে 
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-700 via-brand-600 to-amber-600">
+                            আদর্শ বিদ্যাপীঠ
+                        </span>
+                    </h2>
+
+                    <!-- সাবটাইটেল -->
+                    <p data-aos="fade-up" data-aos-duration="750" data-aos-delay="200" class="text-base sm:text-lg text-slate-600 leading-relaxed font-medium max-w-2xl mx-auto lg:mx-0">
+                        মানুষের কল্যাণে নিবেদিত মারকাযুল কুরআন মাদ্রাসা। দিনাজপুরের ঘোড়াঘাটের বারপাইকেরগড়ের মনোরম স্নিগ্ধ পরিবেশে আপনার সন্তানকে কোরআনের হাফেজ ও চরিত্রবান আধুনিক সুনাগরিক হিসেবে গড়ে তুলুন।
+                    </p>
+
+                    <!-- বিশেষ সুবিধা হাইলাইটস পিলস -->
+                    <div data-aos="fade-up" data-aos-duration="750" data-aos-delay="300" class="flex flex-wrap gap-2.5 justify-center lg:justify-start pt-1">
+                        <span class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-800 border border-emerald-200 px-3 py-1 rounded-lg text-xs font-bold shadow-xs">
+                            <i class="fa-solid fa-circle-check text-emerald-600"></i> হিফজুল কুরআন
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 border border-amber-200 px-3 py-1 rounded-lg text-xs font-bold shadow-xs">
+                            <i class="fa-solid fa-circle-check text-amber-600"></i> শিশু শ্রেণি থেকে জেনারেল শিক্ষা
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-brand-50 text-brand-800 border border-brand-200 px-3 py-1 rounded-lg text-xs font-bold shadow-xs">
+                            <i class="fa-solid fa-circle-check text-brand-600"></i> আবাসিক ও অনাবাসিক সুবিধা
+                        </span>
+                    </div>
+
+                    <!-- কল টু অ্যাকশন বাটনসমূহ -->
+                    <div data-aos="fade-up" data-aos-duration="750" data-aos-delay="400" class="flex flex-col sm:flex-row gap-3.5 justify-center lg:justify-start pt-4">
+                        <button onclick="openModal('admissionModal')" class="bg-gradient-to-r from-brand-700 to-brand-800 hover:from-brand-800 hover:to-brand-900 text-white px-7 py-4 rounded-2xl font-bold shadow-lg shadow-brand-700/25 hover:shadow-brand-700/40 transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2.5 text-base">
+                            <i class="fa-solid fa-file-pen text-gold-400"></i> অনলাইন ভর্তির আবেদন
+                        </button>
+                        
+                        <a href="tel:01759101172" class="bg-white border-2 border-slate-200 hover:border-brand-600 text-slate-800 hover:text-brand-700 px-6 py-4 rounded-2xl font-bold transition-all duration-300 flex items-center justify-center gap-2.5 shadow-sm hover:-translate-y-0.5">
+                            <i class="fa-solid fa-phone-volume text-brand-600"></i> 01759-101172
+                        </a>
+
+                        <a href="https://wa.me/8801759101172?text=আসসালামু%20আলাইকুম,%20মারকাযুল%20কুরআন%20মাদ্রাসা%20সম্পর্কে%20জানতে%20চাই" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white px-5 py-4 rounded-2xl font-bold transition-all duration-300 flex items-center justify-center gap-2 shadow-md hover:-translate-y-0.5">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ডান পাশ: রিয়েল ইমেজ স্লাইডার (students.jpg, campus_aerial.jpg, classroom.jpg) -->
+                <div data-aos="fade-left" data-aos-duration="900" data-aos-delay="200" class="lg:col-span-5 w-full">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        
+                        <!-- পেছনের আলংকারিক ফ্রেম -->
+                        <div class="absolute -inset-3 bg-gradient-to-tr from-brand-700 via-amber-500 to-emerald-600 rounded-[2.5rem] opacity-25 blur-xl animate-pulse-glow"></div>
+                        
+                        <!-- মূল স্লাইডার কন্টেইনার -->
+                        <div class="relative bg-white p-3 rounded-[2.5rem] shadow-2xl border border-slate-100 overflow-hidden group">
+                            
+                            <div class="relative aspect-[4/3] rounded-[2rem] overflow-hidden bg-slate-100" id="heroCarousel">
+                                
+                                <!-- স্লাইড ১: শিক্ষার্থীরা (students.jpg) -->
+                                <div class="carousel-slide absolute inset-0 opacity-100 transition-opacity duration-1000 ease-in-out">
+                                    <img src="students.jpg" alt="মারকাযুল কুরআন মাদ্রাসার ছাত্রবৃন্দ" class="w-full h-full object-cover smooth-zoom">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4 right-4 text-white">
+                                        <span class="bg-brand-700 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">আমাদের শিক্ষার্থীরা</span>
+                                        <h3 class="text-lg font-bold mt-1 text-white">সুশৃঙ্খল পরিবেশে দ্বীনি ও চরিত্র গঠন</h3>
+                                        <p class="text-xs text-slate-200">বারপাইকেরগড় মাঠ প্রাঙ্গণে মাদ্রাসার প্রিয় শিক্ষার্থীরা</p>
+                                    </div>
+                                </div>
+
+                                <!-- স্লাইড ২: ক্যাম্পাস এরিয়াল ভিউ (campus_aerial.jpg) -->
+                                <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+                                    <img src="campus_aerial.jpg" alt="মারকাযুল কুরআন মাদ্রাসা ক্যাম্পাস" class="w-full h-full object-cover smooth-zoom">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4 right-4 text-white">
+                                        <span class="bg-emerald-700 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">মনোরম ক্যাম্পাস</span>
+                                        <h3 class="text-lg font-bold mt-1 text-white">সবুজ শ্যামল প্রাকৃতিক পরিবেশে বিদ্যাপীঠ</h3>
+                                        <p class="text-xs text-slate-200">ঘোড়াঘাট, দিনাজপুরের শান্ত প্রাকৃতিক দৃশ্য</p>
+                                    </div>
+                                </div>
+
+                                <!-- স্লাইড ৩: ক্লাসরুমে পাঠদান (classroom.jpg) -->
+                                <div class="carousel-slide absolute inset-0 opacity-0 transition-opacity duration-1000 ease-in-out">
+                                    <img src="classroom.jpg" alt="হিফজুল কুরআন পাঠদান ক্লাসরুম" class="w-full h-full object-cover smooth-zoom">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4 right-4 text-white">
+                                        <span class="bg-amber-600 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wider">হিফজ ও নূরানী ক্লাস</span>
+                                        <h3 class="text-lg font-bold mt-1 text-white">সহীহ মাখরাজ ও তাজবীদ সহ কুরআন শিক্ষা</h3>
+                                        <p class="text-xs text-slate-200">দক্ষ হাফেজ ও শিক্ষকদের সার্বক্ষণিক তত্ত্বাবধান</p>
+                                    </div>
+                                </div>
+
+                                <!-- স্লাইডার নেভিগেশন তীর বাটনসমূহ -->
+                                <button onclick="prevSlide()" class="absolute left-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-slate-900/50 hover:bg-brand-700 text-white backdrop-blur-md flex items-center justify-center transition-all z-20 opacity-0 group-hover:opacity-100" aria-label="পূর্ববর্তী স্লাইড">
+                                    <i class="fa-solid fa-chevron-left text-xs"></i>
+                                </button>
+                                <button onclick="nextSlide()" class="absolute right-3 top-1/2 -translate-y-1/2 w-9 h-9 rounded-full bg-slate-900/50 hover:bg-brand-700 text-white backdrop-blur-md flex items-center justify-center transition-all z-20 opacity-0 group-hover:opacity-100" aria-label="পরবর্তী স্লাইড">
+                                    <i class="fa-solid fa-chevron-right text-xs"></i>
+                                </button>
+
+                                <!-- স্লাইডার ডটস -->
+                                <div class="absolute top-4 right-4 flex items-center gap-1.5 z-20 bg-slate-900/40 backdrop-blur-md px-2.5 py-1.5 rounded-full">
+                                    <button onclick="goToSlide(0)" class="carousel-dot w-4 h-1.5 rounded-full bg-white transition-all"></button>
+                                    <button onclick="goToSlide(1)" class="carousel-dot w-2 h-1.5 rounded-full bg-white/50 transition-all"></button>
+                                    <button onclick="goToSlide(2)" class="carousel-dot w-2 h-1.5 rounded-full bg-white/50 transition-all"></button>
+                                </div>
+                            </div>
+
+                            <!-- স্লাইডারের নিচে স্ট্যাটাস বার -->
+                            <div class="mt-3 p-3 bg-slate-50 rounded-2xl border border-slate-100 flex items-center justify-between text-xs">
+                                <div class="flex items-center gap-2">
+                                    <img src="logo.webp" alt="লোগো" class="w-7 h-7 object-contain">
+                                    <span class="font-bold text-slate-800">মারকাযুল কুরআন মাদ্রাসা</span>
+                                </div>
+                                <span class="text-brand-700 font-bold bg-brand-50 px-2 py-0.5 rounded-md border border-brand-200">
+                                    স্থাপিত: ২০১৮ ইং
+                                </span>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         ৪. দ্রুত পরিসংখ্যান কাউন্টার (Quick Stats with Smooth Counter Animation)
+         ========================================== -->
+    <section class="py-10 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                
+                <!-- স্ট্যাট ১: অনুসারী -->
+                <div data-aos="zoom-in-up" data-aos-delay="100" class="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 smooth-hover">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-brand-700 font-outfit">
+                        <span class="stat-counter" data-target="5.7" data-suffix="K+">০</span>
+                    </div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 mt-1">অনলাইন শুভানুধ্যায়ী ও ফলোয়ার</div>
+                </div>
+
+                <!-- স্ট্যাট ২: বৃত্তিপ্রাপ্ত শিক্ষার্থী -->
+                <div data-aos="zoom-in-up" data-aos-delay="200" class="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 smooth-hover">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-emerald-600 font-outfit">
+                        <span class="stat-counter" data-target="150" data-suffix="+">০</span>
+                    </div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 mt-1">সুবিধাবঞ্চিত শিক্ষার্থীকে পূর্ণ বৃত্তি</div>
+                </div>
+
+                <!-- স্ট্যাট ৩: প্রতিষ্ঠাকাল -->
+                <div data-aos="zoom-in-up" data-aos-delay="300" class="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 smooth-hover">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-amber-600 font-outfit">
+                        <span class="stat-counter" data-target="2018" data-suffix="">০</span>
+                    </div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 mt-1">প্রতিষ্ঠার সাল হতে নিরবচ্ছিন্ন সেবা</div>
+                </div>
+
+                <!-- স্ট্যাট ৪: আন্তরিক পরিচর্যা -->
+                <div data-aos="zoom-in-up" data-aos-delay="400" class="p-4 rounded-2xl bg-slate-50/70 border border-slate-100 smooth-hover">
+                    <div class="text-3xl sm:text-4xl font-extrabold text-slate-800 font-outfit">
+                        <span class="stat-counter" data-target="100" data-suffix="%">০</span>
+                    </div>
+                    <div class="text-xs sm:text-sm font-bold text-slate-700 mt-1">অভিজ্ঞ শিক্ষক ও আন্তরিক পরিচর্যা</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ৫. মাদ্রাসা পরিচিতি ও বৈশিষ্ট্য (About Section)
+         ========================================== -->
+    <section id="about" class="py-20 bg-slate-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- বাম পাশ: পরিচিতি কার্ড ও অফিশিয়াল সিল -->
+                <div data-aos="fade-right" data-aos-duration="850" class="lg:col-span-5 space-y-6">
+                    <div class="relative bg-white p-6 sm:p-8 rounded-[2.5rem] shadow-soft border border-slate-100 smooth-hover">
+                        <div class="flex items-center gap-4 border-b border-slate-100 pb-6 mb-6">
+                            <img src="logo.webp" alt="মারকাযুল কুরআন মাদ্রাসা" class="w-16 h-18 object-contain drop-shadow">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900 leading-tight">মারকাযুল কুরআন মাদ্রাসা</h3>
+                                <p class="text-xs font-semibold text-brand-700 mt-0.5">মানুষের কল্যাণে প্রতিষ্ঠিত • স্থাপিত: ২০১৮</p>
+                                <p class="text-xs text-slate-500 mt-0.5">ঘোড়াঘাট, দিনাজপুর</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-4 text-sm text-slate-600 font-medium leading-relaxed">
+                            <p>
+                                <strong class="text-slate-800 font-bold">মারকাযুল কুরআন মাদ্রাসা</strong> উত্তরাঞ্চলের দিনাজপুর জেলার ঘোড়াঘাট থানার বারপাইকেরগড় (রাণীগঞ্জ বাজার) গ্রামে প্রতিষ্ঠিত একটি নির্ভরযোগ্য দ্বীনি শিক্ষাপ্রতিষ্ঠান।
+                            </p>
+                            <p>
+                                প্রতিষ্ঠানটি সম্পূর্ণ অরাজনৈতিক ও দ্বীনি লক্ষ্য নিয়ে শিশুদের সহীহ কুরআন শিক্ষা, হিফজ এবং যুগোপযোগী সাধারণ শিক্ষার আলো ছড়িয়ে দিতে নিরলসভাবে কাজ করে যাচ্ছে।
+                            </p>
+                        </div>
+
+                        <!-- বিশেষ বৈশিষ্ট্যসমূহ -->
+                        <div class="mt-6 pt-6 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs font-bold text-slate-700">
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check-circle text-emerald-600"></i> মনোরম পল্লী পরিবেশ
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check-circle text-emerald-600"></i> নিবিড় পাঠ তদারকি
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check-circle text-emerald-600"></i> সুন্নাহ ভিত্তিক আদব
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <i class="fa-solid fa-check-circle text-emerald-600"></i> মানসম্মত পুষ্টিকর খাবার
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- অবস্থান ও যাতায়াত নির্দেশিকা বক্স -->
+                    <div class="bg-brand-900 text-white p-6 rounded-2xl shadow-md border border-brand-800 flex items-start gap-4 smooth-hover">
+                        <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0 text-gold-400 text-lg">
+                            <i class="fa-solid fa-map-pin"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-white">সহজ যাতায়াত ও অবস্থান</h4>
+                            <p class="text-xs text-slate-200 mt-1 leading-relaxed">
+                                বারপাইকেরগড়, রাণীগঞ্জ বাজার সংলগ্ন, ঘোড়াঘাট, দিনাজপুর। রিকশা, ভ্যান বা অটোরিকশাযোগে রাণীগঞ্জ বাজার থেকে খুব সহজেই মাদ্রাসায় পৌঁছানো যায়।
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ডান পাশ: বিস্তারিত বর্ণনা ও কোর্স রূপরেখা -->
+                <div data-aos="fade-left" data-aos-duration="850" class="lg:col-span-7 space-y-6">
+                    <span class="text-brand-700 font-bold tracking-wider uppercase text-xs sm:text-sm bg-brand-100/60 px-3.5 py-1 rounded-full border border-brand-200">
+                        আমাদের লক্ষ্য ও দর্শন
+                    </span>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+                        কোরআনের আলোয় উদ্ভাসিত হোক <br>
+                        <span class="text-brand-700">প্রতিটি শিশুর ভবিষ্যৎ জীবন</span>
+                    </h2>
+
+                    <p class="text-slate-600 leading-relaxed text-base">
+                        বর্তমান যুগে আমাদের সন্তানদের একদিকে যেমন সহীহ কোরআন তেলাওয়াত ও ইসলামিক আদব-আখলাক শেখা অপরিহার্য, তেমনই সমসাময়িক প্রাথমিক শিক্ষার সঠিক বুনিয়াদ তৈরি করা সমান জরুরি। মারকাযুল কুরআন মাদ্রাসা এই দুইয়ের অপূর্ব সমন্বয়ে পাঠদান নিশ্চিত করে।
+                    </p>
+
+                    <!-- ৩টি প্রধান স্তম্ভ -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                        
+                        <!-- স্তম্ভ ১ -->
+                        <div data-aos="fade-up" data-aos-delay="100" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm smooth-hover hover:border-brand-300">
+                            <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-book-quran"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base mb-1.5">বিশুদ্ধ কোরআন শিক্ষা</h4>
+                            <p class="text-slate-500 text-xs leading-relaxed">মাখরাজ ও তাজবীদের সাথে সহীহ কোরআন পাঠ ও সুমধুর কন্ঠে তিলাওয়াত।</p>
+                        </div>
+
+                        <!-- স্তম্ভ ২ -->
+                        <div data-aos="fade-up" data-aos-delay="200" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm smooth-hover hover:border-emerald-300">
+                            <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base mb-1.5">জেনারেল ও ইসলামিক সমন্বয়</h4>
+                            <p class="text-slate-500 text-xs leading-relaxed">শিশু শ্রেণি থেকেই বাংলা, ইংরেজি ও গণিতের মজবুত বুনিয়াদ গঠন।</p>
+                        </div>
+
+                        <!-- স্তম্ভ ৩ -->
+                        <div data-aos="fade-up" data-aos-delay="300" class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm smooth-hover hover:border-amber-300">
+                            <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl mb-4">
+                                <i class="fa-solid fa-hands-praying"></i>
+                            </div>
+                            <h4 class="font-bold text-slate-900 text-base mb-1.5">সুন্নাহ মোতাবেক তারবিয়াত</h4>
+                            <p class="text-slate-500 text-xs leading-relaxed">ব্যবহারিক জীবনের মাসআলা, দুআ ও ইসলামী শিষ্টাচারের বাস্তব অনুশীলন।</p>
+                        </div>
+
+                    </div>
+
+                    <!-- ভর্তি ও তথ্যের নোটিশ বক্স -->
+                    <div data-aos="fade-up" data-aos-delay="400" class="p-5 rounded-2xl bg-gradient-to-r from-brand-50 via-white to-amber-50 border border-brand-200 flex flex-col sm:flex-row items-center justify-between gap-4 smooth-hover">
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-sm">ভর্তি সংক্রান্ত যেকোনো জিজ্ঞাসায় সরাসরি কল করুন</h4>
+                            <p class="text-xs text-slate-600 mt-0.5">অভিভাবকগণ প্রতিদিন সকাল ৯টা থেকে রাত ৮টা পর্যন্ত মাদ্রাসায় যোগাযোগ করতে পারেন।</p>
+                        </div>
+                        <a href="tel:01759101172" class="bg-brand-700 hover:bg-brand-800 text-white font-bold text-sm px-5 py-2.5 rounded-xl whitespace-nowrap shadow-sm transition-all flex items-center gap-2">
+                            <i class="fa-solid fa-phone"></i> কল করুন
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ৬. শিক্ষা কার্যক্রম ও বিভাগসমূহ (Departments Section)
+         ========================================== -->
+    <section id="departments" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div data-aos="fade-up" class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-700 font-bold tracking-wider uppercase text-xs bg-brand-100/60 px-3.5 py-1 rounded-full border border-brand-200">
+                    আমাদের শিক্ষা বিভাগ
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-4">
+                    শিক্ষামূলক কোর্স ও পাঠ্যক্রম
+                </h2>
+                <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                    মারকাযুল কুরআন মাদ্রাসায় প্রতিটি শিক্ষার্থীর মেধা ও বয়স অনুযায়ী অত্যন্ত যত্নসহকারে পাঠদান করা হয়।
+                </p>
+            </div>
+
+            <!-- বিভাগসমূহের কার্ড গ্রিড -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- বিভাগ ১: শিশু শ্রেণি (প্লে / নার্সারি) -->
+                <div data-aos="fade-up" data-aos-delay="100" class="bg-gradient-to-b from-white to-slate-50 p-8 rounded-[2rem] border border-slate-200 shadow-soft smooth-hover hover:shadow-xl relative group">
+                    <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-700 flex items-center justify-center text-2xl mb-6 group-hover:bg-brand-700 group-hover:text-white transition-all duration-300 shadow-sm">
+                        <i class="fa-solid fa-shapes"></i>
+                    </div>
+                    <div class="inline-block bg-brand-100 text-brand-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-3">
+                        প্রাক-প্রাথমিক বুনিয়াদ
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">শিশু শ্রেণি</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                        ছোট শিশুদের আনন্দের সাথে কুরআন শেখা, বাংলা ও ইংরেজি বর্ণমালা, মৌলিক গণিত, ছড়া ও প্রাত্যহিক দোয়ার চমৎকার সূচনা।
+                    </p>
+                    <ul class="space-y-2.5 text-xs text-slate-600 font-semibold mb-6 border-t border-slate-100 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> শিশুর মানসিক বিকাশ ও স্নেহপূর্ণ পরিচর্যা</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> অক্ষর চেনা ও সুন্দর হাতের লেখা অনুশীলন</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-brand-600"></i> মৌলিক আদব ও নীতিশিক্ষা</li>
+                    </ul>
+                    <button onclick="openModal('admissionModal')" class="w-full py-3 bg-white hover:bg-brand-700 hover:text-white text-brand-700 border border-brand-300 rounded-xl font-bold text-sm transition-all duration-300">
+                        ভর্তির আবেদন করুন
+                    </button>
+                </div>
+
+                <!-- বিভাগ ২: নূরানী ও নাজেরা বিভাগ -->
+                <div data-aos="fade-up" data-aos-delay="200" class="bg-gradient-to-b from-white to-slate-50 p-8 rounded-[2rem] border-2 border-brand-600 shadow-xl smooth-hover relative group">
+                    <div class="absolute -top-3.5 right-6 bg-brand-700 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow">
+                        জনপ্রিয় বিভাগ
+                    </div>
+                    <div class="w-14 h-14 rounded-2xl bg-gold-50 text-gold-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-gold-500 group-hover:text-white transition-all duration-300 shadow-sm">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <div class="inline-block bg-gold-100 text-gold-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-3">
+                        শুদ্ধ তিলাওয়াত কোর্স
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">নূরানী ও নাজেরা বিভাগ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                        সহীহ-শুদ্ধ উচ্চারণে পূর্ণাঙ্গ কুরআন তিলাওয়াত শেখার বিশেষ কোর্স। মাখরাজ ও তাজবীদের বাস্তব নিয়ম কানুন শিক্ষা দেওয়া হয়।
+                    </p>
+                    <ul class="space-y-2.5 text-xs text-slate-600 font-semibold mb-6 border-t border-slate-100 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-600"></i> তাজবীদের নিয়মসহ সাবলীল তিলাওয়াত</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-600"></i> প্রয়োজনীয় সূরা ও মাসনুন দোয়া মুখস্থকরণ</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-600"></i> হিফজ বিভাগের জন্য প্রস্তুতি</li>
+                    </ul>
+                    <button onclick="openModal('admissionModal')" class="w-full py-3 bg-brand-700 hover:bg-brand-800 text-white rounded-xl font-bold text-sm shadow-md transition-all duration-300">
+                        ভর্তির আবেদন করুন
+                    </button>
+                </div>
+
+                <!-- বিভাগ ৩: হিফজুল কুরআন বিভাগ -->
+                <div data-aos="fade-up" data-aos-delay="300" class="bg-gradient-to-b from-white to-slate-50 p-8 rounded-[2rem] border border-slate-200 shadow-soft smooth-hover hover:shadow-xl relative group">
+                    <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl mb-6 group-hover:bg-emerald-600 group-hover:text-white transition-all duration-300 shadow-sm">
+                        <i class="fa-solid fa-book-quran"></i>
+                    </div>
+                    <div class="inline-block bg-emerald-100 text-emerald-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-3">
+                        কোরআন মুখস্থকরণ
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">হিফজুল কুরআন বিভাগ</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed mb-6 font-medium">
+                        দক্ষ ও অভিজ্ঞ হাফেজে কুরআন শিক্ষকদের নিবিড় পরিচর্যা ও তত্ত্বাবধানে আন্তর্জাতিক মানসম্পন্ন পদ্ধতিতে হিফজ সম্পন্নকরণ।
+                    </p>
+                    <ul class="space-y-2.5 text-xs text-slate-600 font-semibold mb-6 border-t border-slate-100 pt-4">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> প্রতিদিনের ছবক, সাতপারা ও নিয়মিত দাওর</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> সুললিত ও সুমধুর সুরের বিশেষ প্রশিক্ষণ</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-emerald-600"></i> আবাসিক হোস্টেল ও সার্বক্ষণিক নিরাপত্তা</li>
+                    </ul>
+                    <button onclick="openModal('admissionModal')" class="w-full py-3 bg-white hover:bg-emerald-700 hover:text-white text-emerald-700 border border-emerald-300 rounded-xl font-bold text-sm transition-all duration-300">
+                        ভর্তির আবেদন করুন
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ৭. হাসানাহ ফাউন্ডেশন পার্টনারশিপ ও সামাজিক উদ্যোগ (Featured Collaboration)
+         ========================================== -->
+    <section id="hasanah" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <!-- ব্যাকগ্রাউন্ড গ্রেডিয়েন্ট লাইটিং -->
+        <div class="absolute -top-40 -right-40 w-96 h-96 bg-brand-600/20 rounded-full blur-[100px] pointer-events-none animate-pulse-glow"></div>
+        <div class="absolute -bottom-40 -left-40 w-96 h-96 bg-emerald-600/20 rounded-full blur-[100px] pointer-events-none animate-float-slow"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- বাম পাশ: টেক্সট ও বিবরণ -->
+                <div data-aos="fade-right" data-aos-duration="850" class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 px-3.5 py-1 rounded-full text-xs font-bold">
+                        <i class="fa-solid fa-handshake-angle"></i> মানবিক ও শিক্ষামূলক পার্টনারশিপ
+                    </div>
+
+                    <h2 class="text-3xl sm:text-4xl font-extrabold leading-tight tracking-tight">
+                        হাসানাহ ফাউন্ডেশনের সহযোগিতায় <br>
+                        <span class="text-gold-400">১৫০+ শিক্ষার্থীর ১ বছরের পূর্ণ শিক্ষাবৃত্তি</span>
+                    </h2>
+
+                    <p class="text-slate-300 text-base leading-relaxed font-normal">
+                        মারকাযুল কুরআন মাদ্রাসার তত্ত্বাবধানে এবং <strong>হাসানাহ ফাউন্ডেশন ও হাসানাহ অলিম্পিয়াডের</strong> মহতী উদ্যোগে দিনাজপুরের ঘোড়াঘাট উপজেলার বারপাইকেরগড় গ্রামের ১৫০ জনেরও বেশি সুবিধাবঞ্চিত ও অসচ্ছল পরিবারের শিক্ষার্থীর ১ বছরের সম্পূর্ণ লেখাপড়ার খরচ, কিতাব ও শিক্ষা সামগ্রী নিশ্চিত করা হয়েছে।
+                    </p>
+
+                    <!-- বিশেষ বৈশিষ্ট্যের তালিকা -->
+                    <div class="space-y-3 pt-2 text-sm font-medium text-slate-200">
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <span>অসচ্ছল ও এতিম শিক্ষার্থীদের বিনামূল্যে পাঠদানের সুযোগ</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <span>বিনামূল্যে কিতাব, খাতা ও শিক্ষা উপকরণ বিতরণ</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-check text-xs"></i>
+                            </div>
+                            <span>মেধাবী শিক্ষার্থীদের মেধা বিকাশ ও অলিম্পিয়াড প্রস্তুতি</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4 flex flex-wrap gap-4">
+                        <button onclick="openModal('donationModal')" class="bg-gold-500 hover:bg-gold-400 text-slate-950 font-bold px-6 py-3 rounded-xl shadow-lg shadow-gold-500/20 transition-all flex items-center gap-2 hover:-translate-y-0.5">
+                            <i class="fa-solid fa-heart text-brand-700"></i> আপনিও শরিক হোন
+                        </button>
+                        <a href="https://www.facebook.com/share/1JpVbr1bix/" target="_blank" class="bg-white/10 hover:bg-white/20 text-white font-bold px-6 py-3 rounded-xl border border-white/20 transition-all flex items-center gap-2 hover:-translate-y-0.5">
+                            <i class="fa-brands fa-facebook-f text-blue-400"></i> ফেসবুক পোস্ট দেখুন
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ডান পাশ: কার্ড ও রিয়েল ফটো ডিসপ্লে (students.jpg) -->
+                <div data-aos="fade-left" data-aos-duration="850" class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-xl p-4 sm:p-5 rounded-[2.5rem] border border-white/20 shadow-2xl relative smooth-hover">
+                        <div class="relative aspect-[4/3] rounded-[2rem] overflow-hidden group">
+                            <img src="students.jpg" alt="হাসানাহ ফাউন্ডেশনের কর্মসূচি ও শিক্ষার্থী সমাবেশ" class="w-full h-full object-cover smooth-zoom">
+                            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-transparent to-transparent"></div>
+                            
+                            <div class="absolute bottom-4 left-4 right-4">
+                                <span class="bg-emerald-600 text-white text-[10px] font-bold px-2.5 py-1 rounded-full uppercase">বারপাইকেরগড়, ঘোড়াঘাট</span>
+                                <h4 class="text-white font-bold text-base mt-1">১৫০+ শিক্ষার্থীর বিশেষ সমাবেশ</h4>
+                                <p class="text-xs text-slate-300">শিক্ষা সহায়তা ও মেধা অন্বেষণ কার্যক্রম</p>
+                            </div>
+                        </div>
+
+                        <!-- কার্ডের ফুটারে তথ্য -->
+                        <div class="mt-4 p-4 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center font-bold text-lg">
+                                    <i class="fa-solid fa-award"></i>
+                                </div>
+                                <div>
+                                    <div class="text-sm font-bold text-white">হাসানাহ অলিম্পিয়াড</div>
+                                    <div class="text-xs text-slate-400">যৌথ শিক্ষা উদ্যোগ</div>
+                                </div>
+                            </div>
+                            <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-1 rounded-lg">
+                                অ্যাক্টিভ প্রকল্প
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ৮. ফটোগ্যালারি ও লাইটবক্স (Photo Gallery)
+         ========================================== -->
+    <section id="gallery" class="py-20 bg-slate-50 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div data-aos="fade-up" class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-700 font-bold tracking-wider uppercase text-xs bg-brand-100/60 px-3.5 py-1 rounded-full border border-brand-200">
+                    আমাদের স্থিরচিত্র
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-4">
+                    মাদ্রাসার কার্যক্রম ও মুহূর্তসমূহ
+                </h2>
+                <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                    আমাদের মাদ্রাসার শিক্ষার্থীরা, ক্লাসরুম এবং মনোরম ক্যাম্পাস পরিবেশের স্থিরচিত্র। ছবিতে ক্লিক করে বড় করে দেখুন।
+                </p>
+            </div>
+
+            <!-- গ্যালারি গ্রিড (ব্যবহার হচ্ছে: students.jpg, campus_aerial.jpg, classroom.jpg) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- গ্যালারি ছবি ১: ছাত্র সমাবেশ (students.jpg) -->
+                <div data-aos="zoom-in" data-aos-delay="100" onclick="openLightbox('students.jpg')" class="group relative overflow-hidden rounded-3xl shadow-soft border border-slate-200 bg-white cursor-pointer smooth-hover">
+                    <div class="aspect-[16/11] w-full overflow-hidden">
+                        <img src="students.jpg" alt="মারকাযুল কুরআন মাদ্রাসার ছাত্রবৃন্দ" class="w-full h-full object-cover smooth-zoom">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                        <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white mb-2 self-end">
+                            <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+                        </div>
+                        <h4 class="font-bold text-base">মাদ্রাসার প্রিয় শিক্ষার্থীরা</h4>
+                        <p class="text-xs text-slate-300">খোলা মাঠে সুশৃঙ্খল কাতারে দাঁড়িয়ে সমাবেশ</p>
+                    </div>
+                </div>
+
+                <!-- গ্যালারি ছবি ২: ক্যাম্পাস ভিউ (campus_aerial.jpg) -->
+                <div data-aos="zoom-in" data-aos-delay="200" onclick="openLightbox('campus_aerial.jpg')" class="group relative overflow-hidden rounded-3xl shadow-soft border border-slate-200 bg-white cursor-pointer smooth-hover">
+                    <div class="aspect-[16/11] w-full overflow-hidden">
+                        <img src="campus_aerial.jpg" alt="ক্যাম্পাস এরিয়াল ভিউ" class="w-full h-full object-cover smooth-zoom">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                        <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white mb-2 self-end">
+                            <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+                        </div>
+                        <h4 class="font-bold text-base">মনোরম সবুজ ক্যাম্পাস</h4>
+                        <p class="text-xs text-slate-300">প্রাকৃতিক সৌন্দর্যে ঘেরা দ্বীনি শিক্ষার পরিবেশ</p>
+                    </div>
+                </div>
+
+                <!-- গ্যালারি ছবি ৩: ক্লাসরুমে অধ্যয়ন (classroom.jpg) -->
+                <div data-aos="zoom-in" data-aos-delay="300" onclick="openLightbox('classroom.jpg')" class="group relative overflow-hidden rounded-3xl shadow-soft border border-slate-200 bg-white cursor-pointer smooth-hover sm:col-span-2 lg:col-span-1">
+                    <div class="aspect-[16/11] w-full overflow-hidden">
+                        <img src="classroom.jpg" alt="হিফজুল কুরআন ক্লাসরুম" class="w-full h-full object-cover smooth-zoom">
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-white">
+                        <div class="w-10 h-10 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white mb-2 self-end">
+                            <i class="fa-solid fa-magnifying-glass-plus text-sm"></i>
+                        </div>
+                        <h4 class="font-bold text-base">হিফজ ও কুরআন পাঠদান</h4>
+                        <p class="text-xs text-slate-300">মনোযোগ সহকারে কোরআন মশক ও মুখস্থকরণ</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ৯. লাইটবক্স মডাল (Lightbox Overlay with Smooth Zoom)
+         ========================================== -->
+    <div id="lightboxOverlay" class="fixed inset-0 bg-slate-950/90 z-[70] hidden flex items-center justify-center opacity-0 transition-opacity duration-300 p-4">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full text-white flex items-center justify-center text-xl transition-colors" aria-label="বন্ধ করুন">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="max-w-4xl max-h-[85vh] overflow-hidden rounded-2xl border border-white/20 shadow-2xl transform scale-95 transition-transform duration-300" id="lightboxContainer">
+            <img id="lightboxImage" src="" alt="লাইটবক্স ইমেজ" class="w-full h-auto max-h-[80vh] object-contain">
+        </div>
+    </div>
+
+    <!-- ==========================================
+         ১০. লিল্লাহ ফান্ড ও দান অনুদান সেকশন (Donation Section)
+         ========================================== -->
+    <section class="py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <div data-aos="fade-up" data-aos-duration="850" class="bg-gradient-to-br from-brand-950 via-slate-900 to-brand-900 rounded-[2.5rem] p-8 sm:p-14 relative overflow-hidden shadow-2xl text-white">
+            
+            <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                
+                <div class="lg:col-span-8 space-y-6">
+                    <span class="bg-gold-500 text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider inline-block">
+                        সাদাকায়ে জারিয়া
+                    </span>
+                    <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">
+                        আপনার যাকাত ও সাদাকাহ <br>
+                        <span class="text-gold-400">কোরআনের শিক্ষার্থীদের জন্য দান করুন</span>
+                    </h2>
+                    <p class="text-slate-300 text-base leading-relaxed font-normal max-w-2xl">
+                        মারকাযুল কুরআন মাদ্রাসায় অধ্যয়নরত বহু দরিদ্র, এতিম ও অসচ্ছল পরিবারের শিক্ষার্থীর পড়াশোনা ও খাবারের ব্যবস্থা লিল্লাহ ফান্ড থেকে করা হয়। আপনার এককালীন বা মাসিক অনুদান হতে পারে পরকালের অনন্ত সঞ্চয়।
+                    </p>
+
+                    <!-- অনুদান দেওয়ার মাধ্যমসমূহ -->
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <div class="bg-white/10 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/10 flex items-center gap-3 smooth-hover">
+                            <i class="fa-solid fa-mobile-screen text-pink-400 text-2xl"></i>
+                            <div>
+                                <div class="text-[11px] text-slate-400 font-semibold">বিকাশ ও নগদ (পার্সোনাল)</div>
+                                <div class="text-base font-bold font-outfit text-white">01759-101172</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/10 backdrop-blur-md px-4 py-3 rounded-2xl border border-white/10 flex items-center gap-3 smooth-hover">
+                            <i class="fa-solid fa-phone-volume text-gold-400 text-2xl"></i>
+                            <div>
+                                <div class="text-[11px] text-slate-400 font-semibold">সরাসরি যোগাযোগের নম্বর</div>
+                                <div class="text-base font-bold font-outfit text-white">01759-101172</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div class="bg-white/10 backdrop-blur-lg p-6 rounded-3xl border border-white/15 text-center w-full max-w-sm space-y-4 smooth-hover">
+                        <div class="w-16 h-16 rounded-2xl bg-gold-400/20 text-gold-400 flex items-center justify-center text-3xl mx-auto">
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white">দান করতে ইচ্ছুক?</h4>
+                        <p class="text-xs text-slate-300 leading-relaxed">
+                            যেকোনো পরিমাণ অর্থ পাঠাতে পারেন। টাকা পাঠানোর পর উক্ত নাম্বারে কল বা মেসেজ দিয়ে কনফার্ম করুন।
+                        </p>
+                        <button onclick="openModal('donationModal')" class="w-full bg-gold-500 hover:bg-gold-400 text-slate-950 font-bold py-3.5 rounded-xl shadow-lg transition-all flex items-center justify-center gap-2 hover:-translate-y-0.5">
+                            <i class="fa-solid fa-wallet"></i> ডোনেশন বিস্তারিত দেখুন
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ১১. যোগাযোগ ও অবস্থান সেকশন (Contact Section)
+         ========================================== -->
+    <section id="contact" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div data-aos="fade-up" class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-brand-700 font-bold tracking-wider uppercase text-xs bg-brand-100/60 px-3.5 py-1 rounded-full border border-brand-200">
+                    আমাদের ঠিকানা
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3 mb-4">
+                    সরাসরি যোগাযোগ করুন
+                </h2>
+                <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                    ভর্তি, দান বা যেকোনো তথ্যের জন্য সরাসরি আমাদের সাথে যোগাযোগ করার ঠিকানা ও মাধ্যম।
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                
+                <!-- বাম পাশ: যোগাযোগের কার্ডসমূহ -->
+                <div data-aos="fade-right" data-aos-duration="850" class="lg:col-span-5 space-y-5">
+                    
+                    <!-- ঠিকানা কার্ড -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4 smooth-hover">
+                        <div class="w-12 h-12 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">মাদ্রাসার ঠিকানা</h4>
+                            <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                গ্রাম: বারপাইকেরগড়, (রাণীগঞ্জ বাজার সংলগ্ন)<br>
+                                ডাকঘর: রানীগঞ্জ, উপজেলা: ঘোড়াঘাট<br>
+                                জেলা: দিনাজপুর, বাংলাদেশ।
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ফোন ও হোয়াটসঅ্যাপ কার্ড -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4 smooth-hover">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">মোবাইল ও হোয়াটসঅ্যাপ</h4>
+                            <p class="text-slate-600 text-sm mt-1">
+                                মোবাইল: <a href="tel:01759101172" class="font-bold text-brand-700 hover:underline">01759-101172</a><br>
+                                হোয়াটসঅ্যাপ: <a href="https://wa.me/8801759101172" target="_blank" class="font-bold text-emerald-600 hover:underline">+880 1759-101172</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- ফেসবুক পেজ কার্ড -->
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 flex items-start gap-4 smooth-hover">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl shrink-0">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-slate-900 text-base">অফিশিয়াল ফেসবুক পেজ</h4>
+                            <p class="text-slate-600 text-sm mt-1 leading-relaxed">
+                                প্রতিদিনের আপডেট, ছবি ও কার্যক্রম দেখতে যুক্ত থাকুন।<br>
+                                <a href="https://www.facebook.com/share/1JpVbr1bix/" target="_blank" class="font-bold text-blue-600 hover:underline inline-flex items-center gap-1 mt-1">
+                                    Facebook Page Link <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ডান পাশ: গুগল ম্যাপস এমবেড (Ghoraghat, Dinajpur) -->
+                <div data-aos="fade-left" data-aos-duration="850" class="lg:col-span-7">
+                    <div class="h-full min-h-[380px] rounded-3xl overflow-hidden border border-slate-200 shadow-soft relative smooth-hover">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115163.63385731998!2d89.17646549242964!3d25.24976722003732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fc9b441f71c4c1%3A0x6b10705f4bfd3d52!2sGhoraghat%2C%20Dinajpur!5e0!3m2!1sen!2sbd!4v1716000000000!5m2!1sen!2sbd" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 380px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="মারকাযুল কুরআন মাদ্রাসা লোকেশন ম্যাপ">
+                        </iframe>
+                        
+                        <!-- ম্যাপের ওপর ভাসমান লোকেশন ব্যাজ -->
+                        <div class="absolute bottom-4 left-4 bg-white/95 backdrop-blur-md p-3.5 rounded-2xl shadow-lg border border-slate-200 text-xs font-bold text-slate-800 flex items-center gap-2.5">
+                            <span class="w-3 h-3 rounded-full bg-brand-600 animate-ping"></span>
+                            <span>মারকাযুল কুরআন মাদ্রাসা, ঘোড়াঘাট, দিনাজপুর</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ১২. ফুটার সেকশন (Clean Footer with Credit)
+         ========================================== -->
+    <footer class="bg-slate-900 text-white pt-16 pb-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+                
+                <!-- প্রতিষ্ঠান পরিচিতি ও লোগো -->
+                <div class="md:col-span-2 space-y-4 pr-0 lg:pr-10">
+                    <div class="flex items-center gap-3.5">
+                        <img src="logo.webp" alt="মারকাযুল কুরআন মাদ্রাসা" class="w-12 h-13 object-contain">
+                        <div>
+                            <h3 class="text-xl font-bold text-white tracking-tight">মারকাযুল কুরআন মাদ্রাসা</h3>
+                            <p class="text-xs text-gold-400 font-semibold">মানুষের কল্যাণে প্রতিষ্ঠিত • স্থাপিত: ২০১৮ ইং</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-relaxed font-normal">
+                        জেনারেল ও ইসলামিক শিক্ষার সমন্বয়ে একটি আদর্শ দ্বীনি শিক্ষাপ্রতিষ্ঠান। বারপাইকেরগড়, রাণীগঞ্জ বাজার, ঘোড়াঘাট, দিনাজপুর।
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://www.facebook.com/share/1JpVbr1bix/" target="_blank" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-blue-600 text-white flex items-center justify-center transition-all" aria-label="Facebook">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://wa.me/8801759101172" target="_blank" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-emerald-600 text-white flex items-center justify-center transition-all" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                        <a href="tel:01759101172" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-brand-700 text-white flex items-center justify-center transition-all" aria-label="Call">
+                            <i class="fa-solid fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- প্রয়োজনীয় লিঙ্কসমূহ -->
+                <div>
+                    <h4 class="text-base font-bold text-white mb-4 border-b border-slate-800 pb-2">প্রয়োজনীয় লিংক</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-400 font-medium">
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-angle-right text-xs text-brand-500"></i> মাদ্রাসা পরিচিতি</a></li>
+                        <li><a href="#departments" class="hover:text-gold-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-angle-right text-xs text-brand-500"></i> শিক্ষা কোর্সসমূহ</a></li>
+                        <li><a href="#hasanah" class="hover:text-gold-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-angle-right text-xs text-brand-500"></i> হাসানাহ ফাউন্ডেশন পার্টনারশিপ</a></li>
+                        <li><a href="#gallery" class="hover:text-gold-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-angle-right text-xs text-brand-500"></i> ফটোগ্যালারি</a></li>
+                        <li><a href="javascript:void(0)" onclick="openModal('admissionModal')" class="hover:text-gold-400 transition-colors flex items-center gap-1.5"><i class="fa-solid fa-angle-right text-xs text-brand-500"></i> অনলাইন ভর্তি ফরম</a></li>
+                    </ul>
+                </div>
+
+                <!-- যোগাযোগ ঠিকানা -->
+                <div>
+                    <h4 class="text-base font-bold text-white mb-4 border-b border-slate-800 pb-2">যোগাযোগ</h4>
+                    <ul class="space-y-3 text-sm text-slate-400 font-medium">
+                        <li class="flex items-start gap-2.5">
+                            <i class="fa-solid fa-location-dot text-brand-500 mt-1 shrink-0"></i>
+                            <span>বারপাইকেরগড়, রাণীগঞ্জ বাজার, ঘোড়াঘাট, দিনাজপুর</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-gold-400 shrink-0"></i>
+                            <a href="tel:01759101172" class="hover:text-white transition-colors font-outfit">01759-101172</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-emerald-400 shrink-0"></i>
+                            <a href="https://wa.me/8801759101172" target="_blank" class="hover:text-white transition-colors font-outfit">+880 1759-101172</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- ফুটার কপিরাইট ও ডেভেলপার ক্রেডিট (Shamim Ahmed Nahid) -->
+            <div class="border-t border-slate-800/80 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; ২০২৬ মারকাযুল কুরআন মাদ্রাসা। সর্বস্বত্ব সংরক্ষিত।</p>
+                <div class="px-4 py-2 bg-slate-800/60 rounded-full border border-slate-700/60 text-slate-400">
+                    Design and Developed by 
+                    <!-- ব্যবহারকারীর রুল অনুযায়ী ক্রেডিট লিংক -->
+                    <a href="https://shamim.website" target="_blank" rel="noopener noreferrer" class="font-bold text-gold-400 hover:text-white transition-colors">
+                        Shamim Ahmed Nahid
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         ১৩. অনলাইন ভর্তি আবেদন মডাল (Admission Modal)
+         ========================================== -->
+    <div id="admissionModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-[80] hidden flex items-center justify-center p-4 opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-[2rem] w-full max-w-lg overflow-hidden shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300 relative max-h-[90vh] overflow-y-auto chat-scroll">
+            
+            <!-- মডাল হেডার -->
+            <div class="bg-gradient-to-r from-brand-900 to-brand-800 p-6 text-white relative">
+                <button onclick="closeModal('admissionModal')" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="flex items-center gap-3">
+                    <img src="logo.webp" alt="লোগো" class="w-10 h-10 object-contain">
+                    <div>
+                        <h4 class="text-xl font-bold">অনলাইন ভর্তি আবেদন</h4>
+                        <p class="text-xs text-gold-400 mt-0.5">মারকাযুল কুরআন মাদ্রাসা (শিক্ষাবর্ষ ২০২৬)</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- মডাল ফর্ম -->
+            <form id="admissionForm" onsubmit="handleAdmissionSubmit(event)" class="p-6 space-y-4 text-sm">
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1.5 text-xs">শিক্ষার্থীর নাম *</label>
+                    <input type="text" id="studentName" required placeholder="শিক্ষার্থীর পূর্ণ নাম লিখুন" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-slate-700 font-bold mb-1.5 text-xs">পিতার নাম / অভিভাবক *</label>
+                        <input type="text" id="guardianName" required placeholder="অভিভাবকের নাম" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all">
+                    </div>
+                    <div>
+                        <label class="block text-slate-700 font-bold mb-1.5 text-xs">মোবাইল নম্বর *</label>
+                        <input type="tel" id="studentPhone" required placeholder="০১৭১১-XXXXXX" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1.5 text-xs">ভর্তির বিভাগ নির্বাচন করুন *</label>
+                    <select id="admissionDept" required class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all bg-white text-slate-700">
+                        <option value="">বিভাগ বাছাই করুন</option>
+                        <option value="শিশু শ্রেণি (জেনারেল ও দ্বীনি শিক্ষা)">শিশু শ্রেণি (জেনারেল ও দ্বীনি শিক্ষা)</option>
+                        <option value="নূরানী ও নাজেরা বিভাগ">নূরানী ও নাজেরা বিভাগ</option>
+                        <option value="হিফজুল কুরআন বিভাগ">হিফজুল কুরআন বিভাগ</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1.5 text-xs">বর্তমান ঠিকানা / গ্রাম</label>
+                    <input type="text" id="studentAddress" placeholder="গ্রাম, উপজেলা, জেলা" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all">
+                </div>
+
+                <div>
+                    <label class="block text-slate-700 font-bold mb-1.5 text-xs">অতিরিক্ত কোনো তথ্য (যদি থাকে)</label>
+                    <textarea id="studentNote" rows="2" placeholder="পূর্বের কোনো পড়াশোনা বা বিশেষ তথ্য..." class="w-full px-4 py-2.5 rounded-xl border border-slate-200 focus:border-brand-600 focus:ring-1 focus:ring-brand-600 outline-none transition-all"></textarea>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-brand-700 hover:bg-brand-800 text-white font-bold py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> হোয়াটসঅ্যাপে আবেদনটি পাঠান
+                    </button>
+                    <p class="text-center text-[11px] text-slate-500 mt-2">
+                        সরাসরি কল করতে পারেন: <strong>01759-101172</strong>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         ১৪. ডোনেশন / লিল্লাহ ফান্ড মডাল (Donation Modal)
+         ========================================== -->
+    <div id="donationModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-[80] hidden flex items-center justify-center p-4 opacity-0 transition-opacity duration-300">
+        <div class="bg-white rounded-[2rem] w-full max-w-md overflow-hidden shadow-2xl border border-slate-100 transform scale-95 transition-transform duration-300 relative">
+            
+            <div class="bg-gradient-to-r from-amber-600 to-amber-700 p-6 text-white relative">
+                <button onclick="closeModal('donationModal')" class="absolute top-5 right-5 w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-white/20 flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold">লিল্লাহ ফান্ডে দান</h4>
+                        <p class="text-xs text-amber-100 mt-0.5">মারকাযুল কুরআন মাদ্রাসা</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 space-y-4 text-sm text-slate-700">
+                <p class="text-xs leading-relaxed text-slate-600">
+                    মারকাযুল কুরআন মাদ্রাসার এতিম ও দরিদ্র শিক্ষার্থীদের খাদ্য, কিতাব এবং পোশাকের জন্য আপনার সাদাকাহ, ফিতরা ও যাকাত প্রেরণ করতে পারেন।
+                </p>
+
+                <div class="p-4 rounded-2xl bg-pink-50 border border-pink-200 flex items-center justify-between">
+                    <div class="flex items-center gap-3">
+                        <i class="fa-solid fa-mobile-screen-button text-2xl text-pink-600"></i>
+                        <div>
+                            <div class="text-xs font-bold text-pink-900">বিকাশ ও নগদ (পার্সোনাল)</div>
+                            <div class="text-base font-extrabold font-outfit text-pink-700">01759-101172</div>
+                        </div>
+                    </div>
+                    <button onclick="copyNumber('01759101172')" class="text-xs bg-white text-pink-700 font-bold px-3 py-1.5 rounded-lg border border-pink-300 hover:bg-pink-100 transition-colors">
+                        কপি করুন
+                    </button>
+                </div>
+
+                <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <div class="text-xs font-bold text-slate-800 mb-1">ব্যাংক একাউন্ট অথবা সরাসরি দান:</div>
+                    <p class="text-xs text-slate-600 leading-relaxed">
+                        ব্যাংক একাউন্টের তথ্য জানতে অথবা সরাসরি মাদ্রাসায় অনুদান পৌঁছাতে কল করুন: <strong class="text-brand-700">01759-101172</strong>
+                    </p>
+                </div>
+
+                <button onclick="closeModal('donationModal')" class="w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 rounded-xl transition-all">
+                    ঠিক আছে, ধন্যবাদ
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         ১৫. স্মার্ট এআই সহায়িকা চ্যাট উইজেট (AI Assistant Widget)
+         ========================================== -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <!-- চ্যাট উইন্ডো -->
+        <div id="aiChatWindow" class="hidden w-[340px] sm:w-[360px] bg-white rounded-3xl shadow-2xl border border-slate-200 mb-4 overflow-hidden transform transition-all duration-300">
+            
+            <!-- চ্যাট হেডার -->
+            <div class="bg-brand-900 p-4 flex justify-between items-center text-white">
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <img src="logo.webp" alt="লোগো" class="w-9 h-9 object-contain bg-white rounded-xl p-1">
+                        <div class="absolute -bottom-0.5 -right-0.5 w-3 h-3 bg-emerald-400 border-2 border-brand-900 rounded-full"></div>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-sm leading-tight">মারকাযুল কুরআন সহায়িকা</h4>
+                        <p class="text-[11px] text-brand-200">স্মার্ট ইনফরমেশন অ্যাসিস্ট্যান্ট</p>
+                    </div>
+                </div>
+                <button onclick="toggleChat()" class="text-slate-400 hover:text-white transition-colors w-7 h-7 rounded-full flex items-center justify-center">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <!-- চ্যাট এরিয়া -->
+            <div id="chatMessages" class="h-[280px] bg-slate-50 p-4 overflow-y-auto text-xs space-y-3 chat-scroll">
+                <div class="flex gap-2.5">
+                    <div class="w-7 h-7 rounded-full bg-brand-100 text-brand-800 flex items-center justify-center shrink-0 text-xs">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-3 rounded-2xl rounded-tl-sm text-slate-700 leading-relaxed shadow-sm">
+                        আসসালামু আলাইকুম! মারকাযুল কুরআন মাদ্রাসায় আপনাকে স্বাগতম। ভর্তি, বিভাগ বা লোকেশন সম্পর্কে জানতে নিচের অপশনে ট্যাপ করুন।
+                    </div>
+                </div>
+
+                <!-- কুইক বাটনসমূহ -->
+                <div class="flex flex-wrap gap-1.5 pl-9">
+                    <button onclick="sendQuickReply('ভর্তি তথ্য')" class="bg-white border border-brand-200 text-brand-800 px-2.5 py-1.5 rounded-lg text-[11px] font-bold hover:bg-brand-50 transition-colors">
+                        ভর্তির যোগ্যতা ও তথ্য
+                    </button>
+                    <button onclick="sendQuickReply('মাদ্রাসার ঠিকানা')" class="bg-white border border-brand-200 text-brand-800 px-2.5 py-1.5 rounded-lg text-[11px] font-bold hover:bg-brand-50 transition-colors">
+                        লোকেশন ও ঠিকানা
+                    </button>
+                    <button onclick="sendQuickReply('যোগাযোগ নম্বর')" class="bg-white border border-brand-200 text-brand-800 px-2.5 py-1.5 rounded-lg text-[11px] font-bold hover:bg-brand-50 transition-colors">
+                        হটলাইন নম্বর
+                    </button>
+                </div>
+            </div>
+
+            <!-- ইনপুট এরিয়া -->
+            <div class="p-3 bg-white border-t border-slate-100 flex items-center gap-2">
+                <input type="text" id="chatInput" placeholder="আপনার প্রশ্ন লিখুন..." onkeypress="if(event.key === 'Enter') handleChatInput()" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs text-slate-700 outline-none focus:border-brand-600">
+                <button onclick="handleChatInput()" class="w-8 h-8 rounded-xl bg-brand-700 hover:bg-brand-800 text-white flex items-center justify-center shrink-0 transition-colors">
+                    <i class="fa-solid fa-paper-plane text-xs"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- চ্যাট টগল ফ্লোটিং বাটন -->
+        <button onclick="toggleChat()" class="w-14 h-14 bg-brand-700 hover:bg-brand-800 text-white rounded-full shadow-xl flex items-center justify-center text-xl transition-all transform hover:scale-105 float-right border-2 border-white" aria-label="সহায়িকা খুলুন">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+    </div>
+
+    <!-- ==========================================
+         ১৬. স্মুথ স্ক্রল-টু-টপ বাটন (Smooth Scroll-To-Top)
+         ========================================== -->
+    <button id="scrollTopBtn" onclick="scrollToTop()" class="fixed bottom-6 left-6 z-40 w-12 h-12 bg-white/90 hover:bg-brand-700 text-slate-700 hover:text-white rounded-full shadow-lg border border-slate-200 backdrop-blur-md flex items-center justify-center opacity-0 pointer-events-none transition-all duration-300 transform translate-y-4 hover:scale-110" aria-label="উপরে যান">
+        <i class="fa-solid fa-arrow-up text-sm"></i>
+    </button>
+
+    <!-- ==========================================
+         ১৭. জাভাস্ক্রিপ্ট লজিক ও মোশন লাইব্রেরি (AOS & Scripts)
+         ========================================== -->
+    <!-- AOS Scroll Motion Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+    <script>
+        // ১. AOS স্ক্রল অ্যানিমেশন ইনিশিয়ালাইজেশন
+        AOS.init({
+            duration: 800,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 60
+        });
+
+        // ২. মোবাইল মেনু টগল
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // ৩. স্মুথ নেভবার স্ক্রল এফেক্ট (Sticky Navbar Scroll Transition)
+        const mainNavbar = document.getElementById('mainNavbar');
+        const scrollTopBtn = document.getElementById('scrollTopBtn');
+
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 40) {
+                mainNavbar.classList.add('navbar-scrolled');
+                // স্ক্রল টু টপ বাটন দৃশ্যমান করা
+                scrollTopBtn.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-4');
+                scrollTopBtn.classList.add('opacity-100', 'translate-y-0');
+            } else {
+                mainNavbar.classList.remove('navbar-scrolled');
+                // স্ক্রল টু টপ বাটন লুকানো
+                scrollTopBtn.classList.add('opacity-0', 'pointer-events-none', 'translate-y-4');
+                scrollTopBtn.classList.remove('opacity-100', 'translate-y-0');
+            }
+        });
+
+        // স্ক্রল টু টপ ফাংশন
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // ৪. হিরো ইমেজ স্লাইডার (Hero Image Slider JS)
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let slideInterval;
+
+        function showSlide(index) {
+            if (index >= slides.length) currentSlide = 0;
+            else if (index < 0) currentSlide = slides.length - 1;
+            else currentSlide = index;
+
+            slides.forEach((slide, i) => {
+                if (i === currentSlide) {
+                    slide.classList.remove('opacity-0');
+                    slide.classList.add('opacity-100');
+                } else {
+                    slide.classList.remove('opacity-100');
+                    slide.classList.add('opacity-0');
+                }
+            });
+
+            dots.forEach((dot, i) => {
+                if (i === currentSlide) {
+                    dot.classList.remove('bg-white/50', 'w-2');
+                    dot.classList.add('bg-white', 'w-4');
+                } else {
+                    dot.classList.remove('bg-white', 'w-4');
+                    dot.classList.add('bg-white/50', 'w-2');
+                }
+            });
+        }
+
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+            resetSlideTimer();
+        }
+
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+            resetSlideTimer();
+        }
+
+        function goToSlide(index) {
+            showSlide(index);
+            resetSlideTimer();
+        }
+
+        function startSlideTimer() {
+            slideInterval = setInterval(nextSlide, 5000);
+        }
+
+        function resetSlideTimer() {
+            clearInterval(slideInterval);
+            startSlideTimer();
+        }
+
+        // ৫. পরিসংখ্যানের জন্য স্মুথ কাউন্টার অ্যানিমেশন (Smooth Numbers Counter Animation)
+        const toBengaliNumber = (num) => {
+            const bengaliDigits = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+            return num.toString().replace(/\d/g, (d) => bengaliDigits[d]);
+        };
+
+        const animateCounters = () => {
+            const counters = document.querySelectorAll('.stat-counter');
+            counters.forEach(counter => {
+                const target = parseFloat(counter.getAttribute('data-target'));
+                const suffix = counter.getAttribute('data-suffix') || '';
+                const isFloat = target % 1 !== 0;
+                const duration = 1800; // ১.৮ সেকেন্ডে অ্যানিমেশন সমাপ্ত হবে
+                const startTime = performance.now();
+
+                const updateCount = (currentTime) => {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    // easeOutQuart ইজিং ফাংশন যাতে শেষের দিকে গতি মসৃণ হয়
+                    const easeProgress = 1 - Math.pow(1 - progress, 4);
+                    const currentVal = isFloat ? (target * easeProgress).toFixed(1) : Math.floor(target * easeProgress);
+
+                    counter.innerText = toBengaliNumber(currentVal) + suffix;
+
+                    if (progress < 1) {
+                        requestAnimationFrame(updateCount);
+                    } else {
+                        counter.innerText = toBengaliNumber(target) + suffix;
+                    }
+                };
+                requestAnimationFrame(updateCount);
+            });
+        };
+
+        // ইন্টারসেকশন অবজারভার দ্বারা ভিউপোর্টে আসলে কাউন্টার চালানো
+        const statsSection = document.querySelector('.stat-counter');
+        if (statsSection) {
+            let counterTriggered = false;
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting && !counterTriggered) {
+                        counterTriggered = true;
+                        animateCounters();
+                    }
+                });
+            }, { threshold: 0.3 });
+            counterObserver.observe(statsSection.closest('section'));
+        }
+
+        // ৬. মডাল ওপেন ও ক্লোজ ফাংশনসমূহ (Smooth Scale & Fade Modals)
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.remove('hidden');
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modal.firstElementChild.classList.remove('scale-95');
+                modal.firstElementChild.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.add('opacity-0');
+            modal.firstElementChild.classList.remove('scale-100');
+            modal.firstElementChild.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+            }, 300);
+        }
+
+        // ৭. লাইটবক্স গ্যালারি
+        const lightboxOverlay = document.getElementById('lightboxOverlay');
+        const lightboxContainer = document.getElementById('lightboxContainer');
+        const lightboxImage = document.getElementById('lightboxImage');
+
+        function openLightbox(src) {
+            lightboxImage.src = src;
+            lightboxOverlay.classList.remove('hidden');
+            setTimeout(() => {
+                lightboxOverlay.classList.remove('opacity-0');
+                lightboxContainer.classList.remove('scale-95');
+                lightboxContainer.classList.add('scale-100');
+            }, 10);
+        }
+
+        function closeLightbox() {
+            lightboxOverlay.classList.add('opacity-0');
+            lightboxContainer.classList.remove('scale-100');
+            lightboxContainer.classList.add('scale-95');
+            setTimeout(() => {
+                lightboxOverlay.classList.add('hidden');
+            }, 300);
+        }
+
+        // ৮. অনলাইন ভর্তি ফর্ম জমা দেওয়া (হোয়াটসঅ্যাপে সরাসরি প্রেরণ)
+        function handleAdmissionSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('studentName').value;
+            const guardian = document.getElementById('guardianName').value;
+            const phone = document.getElementById('studentPhone').value;
+            const dept = document.getElementById('admissionDept').value;
+            const address = document.getElementById('studentAddress').value;
+            const note = document.getElementById('studentNote').value;
+
+            const text = `*মারকাযুল কুরআন মাদ্রাসা - নতুন ভর্তি আবেদন*%0A` +
+                         `--------------------------------%0A` +
+                         `*শিক্ষার্থীর নাম:* ${encodeURIComponent(name)}%0A` +
+                         `*অভিভাবক:* ${encodeURIComponent(guardian)}%0A` +
+                         `*মোবাইল নম্বর:* ${encodeURIComponent(phone)}%0A` +
+                         `*বিভাগ:* ${encodeURIComponent(dept)}%0A` +
+                         `*ঠিকানা:* ${encodeURIComponent(address || 'উল্লেখ নেই')}%0A` +
+                         `*মন্তব্য:* ${encodeURIComponent(note || 'নেই')}`;
+
+            window.open(`https://wa.me/8801759101172?text=${text}`, '_blank');
+            closeModal('admissionModal');
+        }
+
+        // ৯. বিকাশ নাম্বার কপি
+        function copyNumber(num) {
+            navigator.clipboard.writeText(num).then(() => {
+                alert('বিকাশ নম্বরটি কপি করা হয়েছে: ' + num);
+            });
+        }
+
+        // ১০. এআই চ্যাটবক্স সহায়িকা লজিক
+        const aiChatWindow = document.getElementById('aiChatWindow');
+        const chatMessages = document.getElementById('chatMessages');
+
+        function toggleChat() {
+            aiChatWindow.classList.toggle('hidden');
+        }
+
+        function sendQuickReply(type) {
+            let userText = type;
+            let replyText = '';
+
+            if (type === 'ভর্তি তথ্য') {
+                replyText = 'মারকাযুল কুরআন মাদ্রাসায় ২০২৬ শিক্ষাবর্ষে শিশু শ্রেণি (জেনারেল ও ইসলামিক সমন্বয়) এবং হিফজুল কুরআন বিভাগে ভর্তি চলছে। বিস্তারিত জানতে অনলাইন ভর্তি ফরম পূরণ করুন বা কল করুন 01759-101172 নম্বরে।';
+            } else if (type === 'মাদ্রাসার ঠিকানা') {
+                replyText = 'মাদ্রাসার অবস্থান: বারপাইকেরগড়, রাণীগঞ্জ বাজার সংলগ্ন, ঘোড়াঘাট, দিনাজপুর।';
+            } else if (type === 'যোগাযোগ নম্বর') {
+                replyText = 'আমাদের হটলাইন ও হোয়াটসঅ্যাপ নম্বর: 01759-101172। আপনি যেকোনো সময় যোগাযোগ করতে পারেন।';
+            }
+
+            addChatMessage('user', userText);
+            setTimeout(() => {
+                addChatMessage('bot', replyText);
+            }, 300);
+        }
+
+        function handleChatInput() {
+            const input = document.getElementById('chatInput');
+            const val = input.value.trim();
+            if (!val) return;
+
+            addChatMessage('user', val);
+            input.value = '';
+
+            setTimeout(() => {
+                let botAnswer = 'আপনার বার্তার জন্য ধন্যবাদ। মারকাযুল কুরআন মাদ্রাসা সম্পর্কে সরাসরি জানতে আমাদের নম্বরে কল করুন: 01759-101172 অথবা আমাদের ফেসবুক পেজে মেসেজ দিন।';
+                if (val.includes('ভর্তি') || val.includes('ক্লাস')) {
+                    botAnswer = 'আমাদের শিশু শ্রেণি, নূরানী, নাজেরা ও হিফজুল কুরআন বিভাগে ভর্তি চলছে। "অনলাইন ভর্তি" বাটনে ক্লিক করে এখনই আবেদন করতে পারেন।';
+                } else if (val.includes('কোথায়') || val.includes('ঠিকানা') || val.includes('লোকেশন')) {
+                    botAnswer = 'মারকাযুল কুরআন মাদ্রাসা বারপাইকেরগড় (রাণীগঞ্জ বাজার), ঘোড়াঘাট, দিনাজপুরে অবস্থিত।';
+                } else if (val.includes('দান') || val.includes('বিকাশ') || val.includes('যাকাত')) {
+                    botAnswer = 'আমাদের বিকাশ/নগদ পার্সোনাল নম্বর: 01759-101172। আপনার অনুদান লিল্লাহ ফান্ডে সাদাকায়ে জারিয়া হিসেবে গৃহীত হবে।';
+                }
+                addChatMessage('bot', botAnswer);
+            }, 400);
+        }
+
+        function addChatMessage(sender, text) {
+            const div = document.createElement('div');
+            if (sender === 'user') {
+                div.className = 'flex justify-end';
+                div.innerHTML = `<div class="bg-brand-700 text-white p-3 rounded-2xl rounded-tr-sm text-xs leading-relaxed max-w-[80%]">${text}</div>`;
+            } else {
+                div.className = 'flex gap-2.5';
+                div.innerHTML = `
+                    <div class="w-7 h-7 rounded-full bg-brand-100 text-brand-800 flex items-center justify-center shrink-0 text-xs">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <div class="bg-white border border-slate-200 p-3 rounded-2xl rounded-tl-sm text-slate-700 leading-relaxed shadow-sm max-w-[80%]">
+                        ${text}
+                    </div>
+                `;
+            }
+            chatMessages.appendChild(div);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+
+        // পেজ লোড হলে স্লাইডার চালু করা
+        document.addEventListener('DOMContentLoaded', () => {
+            showSlide(0);
+            startSlideTimer();
+        });
+    </script>
+
+</body>
+</html>
