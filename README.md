@@ -38,7 +38,7 @@
 ```text
 Markajut Tanzil Madrasha/
 │
-├── index.html                  # মূল সিঙ্গেল পেজ ওয়েব অ্যাপ্লিকেশন
+├── public/index.html            # মূল সিঙ্গেল পেজ ওয়েব অ্যাপ্লিকেশন
 ├── logo.jpeg                   # মারকাযুত তানযীলের অফিসিয়াল লোগো
 ├── Mufty Monoar Hossen.jpg    # পরিচালক মুফতী মনোয়ার হোসাইন সাহেবের ছবি
 ├── 546362136..._n.jpg          # প্রতিষ্ঠানের অফিসিয়াল ব্যানার ও পরিচিতি
@@ -57,7 +57,7 @@ Markajut Tanzil Madrasha/
 ## 🛠️ ব্যবহৃত প্রযুক্তি (Tech Stack)
 
 - **মার্কআপ:** HTML5 (Semantic Structure)
-- **স্টাইলিং:** [Tailwind CSS](https://tailwindcss.com/) (CDN via Custom Config)
+- **স্টাইলিং:** [Tailwind CSS](https://tailwindcss.com/) (`tailwind.config.js`, `npm run build` দিয়ে `public/tailwind.css` তৈরি হয়)
 - **স্ক্রিপ্টিং:** ভ্যানিলা জাভাস্ক্রিপ্ট (ES6+)
 - **আইকনস:** [Font Awesome 6 Pro/Free](https://fontawesome.com/)
 - **অ্যানিমেশন:** [AOS - Animate On Scroll](https://michalsnik.github.io/aos/)

@@ -16,10 +16,10 @@
 
     <!-- ওপেন গ্রাফ / ফেসবুক মেটা ট্যাগ (Open Graph) -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.facebook.com/profile.php?id=61568361252223">
+    <meta property="og:url" content="https://markajuttanzil.modinaonlinemadrasah.com/">
     <meta property="og:title" content="মারকাযুত তানযীল ঢাকা | ইলম হোক আমাদের শক্তি আর উম্মাহ হোক এর ফলভোগী">
     <meta property="og:description" content="মুফতী মনোয়ার হোসাইন সাহেব পরিচালিত উচ্চতর ফিক্বহ, দাওয়াহ ও ইসলামিক গবেষণা প্রতিষ্ঠান। বনশ্রী লিংক রোড, ঢাকা।">
-    <meta property="og:image" content="546362136_122159895866612041_6134119792029063669_n.jpg">
+    <meta property="og:image" content="https://markajuttanzil.modinaonlinemadrasah.com/546362136_122159895866612041_6134119792029063669_n.jpg">
 
     <!-- গুগল ফন্টস: বাংলা টাইপোগ্রাফির জন্য Hind Siliguri এবং আধুনিক ইংরেজি/সংখ্যার জন্য Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,57 +27,12 @@
     <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
     
     <!-- ফন্ট অসাম ৬ আইকনস -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="vendor/fontawesome.min.css">
 
     <!-- AOS (Animate On Scroll) স্ক্রল অ্যানিমেশন সিএসএস -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="vendor/aos.css">
 
     <!-- Tailwind CSS সিডিএন -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        bengali: ['Hind Siliguri', 'sans-serif'],
-                        outfit: ['Outfit', 'sans-serif'],
-                        arabic: ['Amiri', 'serif'],
-                    },
-                    colors: {
-                        // মারকাযুত তানযীল লোগোর ডিপ টিল-গ্রিন ও এমারেল্ড প্যালেট
-                        tanzil: {
-                            50: '#f0fdfa',
-                            100: '#ccfbf1',
-                            200: '#99f6e4',
-                            500: '#14b8a6',
-                            600: '#0d9488',
-                            700: '#0f766e',
-                            800: '#115e59',
-                            900: '#0a4d4a', // মূল ডিপ টিল কালার
-                            950: '#042f2e',
-                        },
-                        // মারকাযুত তানযীল লোগোর সোনালী/গোল্ড প্যালেট
-                        gold: {
-                            50: '#fbf8ee',
-                            100: '#f5eed3',
-                            200: '#ebdaa6',
-                            300: '#dec274',
-                            400: '#d1a847',
-                            500: '#c88a2c', // মূল গোল্ড কালার
-                            600: '#b07021',
-                            700: '#8c531c',
-                            800: '#73431d',
-                        }
-                    },
-                    boxShadow: {
-                        'soft': '0 12px 35px -8px rgba(10, 77, 74, 0.08)',
-                        'tanzil-glow': '0 0 25px rgba(13, 148, 136, 0.22)',
-                        'gold-glow': '0 0 25px rgba(200, 138, 44, 0.28)',
-                    }
-                }
-            }
-        }
-    </script>
 
     <style>
         html {
@@ -145,6 +100,9 @@
             font-family: 'Amiri', serif;
         }
     </style>
+    <link rel="canonical" href="https://markajuttanzil.modinaonlinemadrasah.com/">
+    <!-- Compiled Tailwind: keep it after the page styles -->
+    <link rel="stylesheet" href="tailwind.css">
 </head>
 <body class="antialiased selection:bg-tanzil-800 selection:text-white">
 
@@ -195,18 +153,18 @@
                     </div>
                     <div>
                         <div class="flex items-center gap-1.5">
-                            <span class="text-xl sm:text-2xl font-bold text-slate-900 group-hover:text-tanzil-800 transition-colors tracking-tight">
+                            <span class="whitespace-nowrap text-lg sm:text-2xl font-bold text-slate-900 group-hover:text-tanzil-800 transition-colors tracking-tight">
                                 মারকাযুত তানযীল ঢাকা
                             </span>
                         </div>
-                        <p class="text-xs font-semibold text-tanzil-700 tracking-wide flex items-center gap-1">
+                        <p class="text-xs font-semibold text-tanzil-700 tracking-wide hidden sm:flex items-center gap-1 whitespace-nowrap">
                             <i class="fa-solid fa-location-dot text-[11px] text-gold-600"></i> মুসাফির ভবন, টেকপাড়া, বনশ্রী, ঢাকা
                         </p>
                     </div>
                 </a>
 
                 <!-- ডেস্কটপ মেনু লিঙ্কসমূহ -->
-                <div class="hidden lg:flex items-center space-x-6">
+                <div class="hidden xl:flex items-center space-x-4 text-sm whitespace-nowrap">
                     <a href="#about" class="text-slate-700 hover:text-tanzil-800 font-semibold transition-colors">পরিচিতি</a>
                     <a href="#departments" class="text-slate-700 hover:text-tanzil-800 font-semibold transition-colors">বিভাগসমূহ</a>
                     <a href="#halaqah" class="text-slate-700 hover:text-tanzil-800 font-semibold transition-colors flex items-center gap-1.5">
@@ -229,8 +187,8 @@
                 </div>
 
                 <!-- মোবাইল মেনু টগল বাটন -->
-                <div class="lg:hidden flex items-center gap-2">
-                    <button onclick="openModal('admissionModal')" class="bg-tanzil-800 text-white text-xs px-3 py-2 rounded-lg font-bold flex items-center gap-1.5 shadow-sm">
+                <div class="xl:hidden flex items-center gap-2">
+                    <button onclick="openModal('admissionModal')" class="bg-tanzil-800 text-white text-xs px-3 py-2 rounded-lg font-bold hidden sm:flex items-center gap-1.5 shadow-sm">
                         ভর্তি আবেদন
                     </button>
                     <button id="mobileMenuBtn" class="text-slate-700 hover:text-tanzil-800 p-2.5 bg-slate-100 rounded-xl focus:outline-none transition-colors" aria-label="মেনু খুলুন">
@@ -241,7 +199,7 @@
         </div>
 
         <!-- মোবাইল মেনু ড্রপডাউন -->
-        <div id="mobileMenu" class="hidden lg:hidden bg-white border-b border-slate-200 shadow-xl transition-all duration-300">
+        <div id="mobileMenu" class="hidden xl:hidden bg-white border-b border-slate-200 shadow-xl transition-all duration-300">
             <div class="px-5 pt-3 pb-6 space-y-2 text-center font-medium">
                 <a href="#about" class="block py-2 text-slate-700 hover:bg-tanzil-50 hover:text-tanzil-800 rounded-lg">পরিচিতি</a>
                 <a href="#departments" class="block py-2 text-slate-700 hover:bg-tanzil-50 hover:text-tanzil-800 rounded-lg">বিভাগসমূহ</a>
@@ -1505,7 +1463,7 @@
     <!-- ========================================================
          ১৫. জাভাস্ক্রিপ্ট স্ক্রিপ্টসমূহ (Interactive Scripts)
          ======================================================== -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="vendor/aos.js"></script>
     <script>
         // ১. AOS স্ক্রল অ্যানিমেশন চালু
         AOS.init({

@@ -1,0 +1,12 @@
+{
+  "name": "markajuttanzil",
+  "private": true,
+  "scripts": {
+    "build": "tailwindcss -i src/tailwind.css -o public/tailwind.css --minify",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "wrangler": "^4.0.0"
+  }
+}
